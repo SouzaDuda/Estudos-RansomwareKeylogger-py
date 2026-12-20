@@ -1,4 +1,4 @@
-# Ransomware — Estudo com Python
+# Ransomware
 
 ## Sobre
 
