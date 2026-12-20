@@ -57,6 +57,4 @@ Entre as principais medidas estudadas estão:
 
 O estudo desses conceitos permite relacionar conceitos de programação com situações de segurança da informação, demonstrando a importância de compreender as ameaças digitais e adotar práticas preventivas no desenvolvimento.
 
----
-
-**Projeto desenvolvido para fins educacionais — DIO.**
+Projeto do Bootcamp do Santander de Cibersegurança, 2026 na DIO.
